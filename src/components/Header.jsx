@@ -7,26 +7,26 @@ export default function Header() {
     <header className="header">
       <div className="header-content">
         <h1 className="logo">
-          <Link to="/">Monitor Panel</Link>
+          <Link to="/">Панель процессинга</Link>
         </h1>
         <nav className="nav">
           <Link 
             to="/" 
             className={`nav-link ${location.pathname === '/' ? 'active' : ''}`}
           >
-            Dashboard
+            Панель Управления
           </Link>
           <Link 
             to="/monitors" 
             className={`nav-link ${location.pathname === '/monitors' ? 'active' : ''}`}
           >
-            Monitors
+            процессы
           </Link>
           <Link 
             to="/settings" 
             className={`nav-link ${location.pathname === '/settings' ? 'active' : ''}`}
           >
-            Settings
+            Настройки
           </Link>
         </nav>
       </div>

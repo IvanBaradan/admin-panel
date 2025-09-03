@@ -1,95 +1,83 @@
-# React + Vite
+# Панель Мониторинга
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Современная панель мониторинга на основе React, созданная с помощью Vite.
 
-Currently, two official plugins are available:
+## Возможности
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- 📊 **Панель Управления**: Обзор состояния системы и метрик
+- 🖥️ **Мониторы**: Управление системными мониторами
+- ⚙️ **Настройки**: Конфигурация панели и уведомлений
+- 📱 **Адаптивный Дизайн**: Работает на всех устройствах
+- 🚀 **Быстрая Сборка**: Работает на Vite
 
-## Expanding the ESLint configuration
+## Технологический Стек
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **React 19** - Современный React с хуками
+- **Vite 7** - Быстрый инструмент сборки
+- **React Router** - Маршрутизация
+- **CSS3** - Современные стили
 
-# Monitor Panel
+## Начало Работы
 
-A modern React-based monitoring dashboard built with Vite.
+### Предварительные Требования
 
-## Features
+- Node.js 16+ и npm
 
-- 📊 **Dashboard**: Real-time overview of system status and metrics
-- 🖥️ **Monitors**: Manage and view all system monitors
-- ⚙️ **Settings**: Configure panel preferences and notifications
-- 📱 **Responsive Design**: Works on desktop, tablet, and mobile devices
-- 🚀 **Fast Build**: Powered by Vite for lightning-fast development
+### Установка
 
-## Tech Stack
-
-- **React 19** - Modern React with hooks
-- **Vite 7** - Fast build tool and dev server
-- **React Router** - Client-side routing
-- **CSS3** - Modern styling with Grid and Flexbox
-
-## Getting Started
-
-### Prerequisites
-
-- Node.js 16+ and npm
-
-### Installation
-
-1. Clone the repository:
-```
+1. Клонируйте репозиторий:
+```bash
 git clone https://github.com/yourusername/monitor-panel.git
 cd monitor-panel
-
 ```
 
-2. Install dependencies:
-```
+2. Установите зависимости:
+```bash
 npm install
-
 ```
 
-3. Start the development server:
-```
+3. Запустите сервер разработки:
+```bash
 npm run dev
-
 ```
 
-4. Open your browser and visit `http://localhost:5173`
+4. Откройте `http://localhost:5173` в браузере
 
-## Available Scripts
+## Доступные Команды
 
-- `npm run dev` - Start development server
-- `npm run build` - Build for production
-- `npm run preview` - Preview production build locally
-- `npm run serve` - Serve production build (for deployment)
+- `npm run dev` - Запуск сервера разработки
+- `npm run build` - Сборка для продакшена
+- `npm run preview` - Предпросмотр сборки
+- `npm run lint` - Проверка кода
 
-## Deployment
+## Развертывание
 
-### Build for Production
+Для продакшена выполните `npm run build` и загрузите папку `dist` на:
+
+- **Vercel** - Подключите GitHub репозиторий
+- **Netlify** - Перетащите папку dist
+- **GitHub Pages** - Используйте GitHub Actions
+
+## Структура Проекта
 
 ```
-npm run build
-
+admin-panel/
+├── src/
+│   ├── components/Header.jsx
+│   ├── pages/
+│   │   ├── Dashboard.jsx
+│   │   ├── Monitors.jsx
+│   │   └── Settings.jsx
+│   ├── App.jsx
+│   └── main.jsx
+├── package.json
+└── README.md
 ```
 
-This creates a `dist` folder with optimized production files.
+## Лицензия
 
-### Deploy to Static Hosting
+MIT License
 
-The built files in the `dist` folder can be deployed to any static hosting service:
+## Поддержка
 
-- **Vercel**: Connect your GitHub repo for automatic deployments
-- **Netlify**: Drag and drop the `dist` folder or connect your repo
-- **GitHub Pages**: Use GitHub Actions to deploy
-- **Any web server**: Upload the `dist` folder contents
-
-## License
-
-This project is licensed under the MIT License.
-
-## Support
-
-For support and questions, please open an issue on GitHub.
+Создайте issue на GitHub для вопросов и поддержки.
