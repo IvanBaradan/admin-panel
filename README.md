@@ -74,10 +74,6 @@ admin-panel/
 └── README.md
 ```
 
-## Лицензия
 
-MIT License
-
-## Поддержка
 
 Создайте issue на GitHub для вопросов и поддержки.
